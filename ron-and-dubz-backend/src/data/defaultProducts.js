@@ -1,0 +1,17 @@
+module.exports = [
+  { name: 'Office Table (24*48)', category: 'Tables', price: 4000, stock: 8, image: 'https://images.unsplash.com/photo-1449247709967-d4461a6a6103?w=400', description: 'Compact office table for everyday use.' },
+  { name: 'Computer Table (70*24)', category: 'Tables', price: 12000, stock: 4, image: 'https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=400', description: 'Computer table with wide working space.' },
+  { name: 'Center Table (24*30)', category: 'Tables', price: 2500, stock: 8, image: 'https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?w=400', description: 'Center table for living room arrangements.' },
+  { name: 'Aparador 36 B (36*72)', category: 'Cabinets', price: 6000, stock: 5, image: 'https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=400', description: 'Cabinet for general storage needs.' },
+  { name: 'Aparador 60 3n1 (60*72)', category: 'Cabinets', price: 16000, stock: 2, image: 'https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=400', description: 'Multi-purpose cabinet with larger capacity.' },
+  { name: 'Kitchen Cabinet 48 (30*48)', category: 'Cabinets', price: 5000, stock: 6, image: 'https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=400', description: 'Kitchen storage cabinet for home use.' },
+  { name: 'Judy Dresser (36*68)', category: 'Dressers', price: 7000, stock: 4, image: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400', description: 'Dresser with practical storage space.' },
+  { name: 'Drawer with Mirror (29*52)', category: 'Dressers', price: 6000, stock: 4, image: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400', description: 'Dresser with mirror for daily use.' },
+  { name: 'Slim Dresser (18*64)', category: 'Dressers', price: 3500, stock: 8, image: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400', description: 'Slim dresser for compact spaces.' },
+  { name: 'Bookshelf A (24*72)', category: 'Shelves', price: 5500, stock: 9, image: 'https://images.unsplash.com/photo-1594620302200-9a762244a156?w=400', description: 'Bookshelf for books and decor.' },
+  { name: 'Bookshelf B (60*72)', category: 'Shelves', price: 13000, stock: 4, image: 'https://images.unsplash.com/photo-1594620302200-9a762244a156?w=400', description: 'Large bookshelf for extra storage.' },
+  { name: 'Shoe Rack 01', category: 'Shelves', price: 5500, stock: 10, image: 'https://images.unsplash.com/photo-1594620302200-9a762244a156?w=400', description: 'Storage rack for shoes and small items.' },
+  { name: 'Entertainment TV Stand 36 (36*72)', category: 'TV Stands', price: 6500, stock: 6, image: 'https://images.unsplash.com/photo-1593784991095-a205069470b6?w=400', description: 'TV stand for entertainment spaces.' },
+  { name: 'Entertainment 60 (60*72)', category: 'TV Stands', price: 7500, stock: 5, image: 'https://images.unsplash.com/photo-1593784991095-a205069470b6?w=400', description: 'Longer TV stand with clean design.' },
+  { name: 'Entertainment TV Stand 72 3n1 (72*72)', category: 'TV Stands', price: 18000, stock: 2, image: 'https://images.unsplash.com/photo-1593784991095-a205069470b6?w=400', description: 'Large TV stand with extra utility.' },
+]

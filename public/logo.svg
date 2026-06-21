@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" fill="none">
+  <rect width="900" height="520" fill="#F5F0E8"/>
+  <g transform="translate(150 66)">
+    <path d="M140 268V92C140 64.4 162.4 42 190 42H254C281.6 42 304 64.4 304 92V268" stroke="#4E3A2D" stroke-width="18" stroke-linecap="round"/>
+    <path d="M164 234H280" stroke="#B9854D" stroke-width="18" stroke-linecap="round"/>
+    <path d="M192 268V92" stroke="#B9854D" stroke-width="18" stroke-linecap="round"/>
+    <path d="M252 268V92" stroke="#4E3A2D" stroke-width="18" stroke-linecap="round"/>
+    <path d="M88 292H340" stroke="#4E3A2D" stroke-width="18" stroke-linecap="round"/>
+    <path d="M94 82C110.7 45.7 145.1 22 184 22H260C298.9 22 333.3 45.7 350 82" stroke="#B9854D" stroke-width="14" stroke-linecap="round"/>
+    <rect x="70" y="210" width="138" height="96" rx="16" fill="#4E3A2D"/>
+    <rect x="82" y="226" width="110" height="56" rx="10" fill="none" stroke="#F5F0E8" stroke-width="6"/>
+    <path d="M74 304H96V332H74V304Z" fill="#4E3A2D"/>
+    <path d="M182 304H194V332H182V304Z" fill="#4E3A2D"/>
+    <rect x="224" y="204" width="126" height="112" rx="10" fill="#B9854D"/>
+    <rect x="232" y="212" width="110" height="96" rx="8" fill="none" stroke="#4E3A2D" stroke-width="6"/>
+    <path d="M242 246H332" stroke="#4E3A2D" stroke-width="6" stroke-linecap="round"/>
+    <path d="M242 278H332" stroke="#4E3A2D" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <text x="450" y="392" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="62" fill="#4E3A2D" letter-spacing="2">RON</text>
+  <text x="450" y="392" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#B9854D" letter-spacing="4">AND</text>
+  <text x="450" y="392" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="62" fill="#4E3A2D" letter-spacing="2">DUBZ</text>
+  <text x="450" y="462" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#B9854D" letter-spacing="8">FURNITURE SHOP</text>
+</svg>
